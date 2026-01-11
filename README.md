@@ -12,7 +12,7 @@
 
 **优惠码：2026**
 
-:point_right: [直达 Kuroit 官网领取优惠](https://my.kuroit.com/aff.php?aff=419)
+👉️ [直达 Kuroit 官网领取优惠](https://my.kuroit.com/aff.php?aff=419)
 
 这个优惠码能干啥？简单粗暴——**所有 VPS 套餐永久享 26% 折扣**。不管你是买伦敦的、达拉斯的、洛杉矶的，还是他们最新上线的新西兰奥克兰机房，统统都能用。
 
@@ -117,7 +117,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 电信和联通宽带用户，做面向国内的服务或者需要低延迟的应用。
 
-:point_right: [查看日本东京 VPS 套餐](https://my.kuroit.com/store/tokyo-jp-vps-servers?aff=419)
+👉 [查看日本东京 VPS 套餐](https://my.kuroit.com/store/tokyo-jp-vps-servers?aff=419)
 
 ### 新加坡机房 ⭐⭐⭐⭐
 
@@ -132,7 +132,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 移动和联通宽带用户，做东南亚业务的也很合适。
 
-:point_right: [查看新加坡 VPS 套餐](https://my.kuroit.com/store/singapore-sg-vps-servers?aff=419)
+👉 [查看新加坡 VPS 套餐](https://my.kuroit.com/store/singapore-sg-vps-servers?aff=419)
 
 ### 英国伦敦/西米德兰机房 ⭐⭐⭐⭐
 
@@ -147,7 +147,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 需要欧洲 IP 或者做外贸业务的用户。
 
-:point_right: [查看英国伦敦 VPS 套餐](https://my.kuroit.com/store/london-uk-vps-servers?aff=419)
+👉 [查看英国伦敦 VPS 套餐](https://my.kuroit.com/store/london-uk-vps-servers?aff=419)
 
 ### 美国洛杉矶机房 ⭐⭐⭐
 
@@ -162,7 +162,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 需要美国西海岸 IP 的用户，或者做面向北美市场的业务。
 
-:point_right: [查看洛杉矶 VPS 套餐](https://my.kuroit.com/store/los-angeles-usa-vps-servers?aff=419)
+👉 [查看洛杉矶 VPS 套餐](https://my.kuroit.com/store/los-angeles-usa-vps-servers?aff=419)
 
 ### 荷兰阿姆斯特丹机房 ⭐⭐⭐⭐
 
@@ -177,7 +177,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 需要欧洲 IP，特别是联通宽带用户。
 
-:point_right: [查看荷兰阿姆斯特丹 VPS 套餐](https://my.kuroit.com/store/netherlands-nl-vps-servers?aff=419)
+👉 [查看荷兰阿姆斯特丹 VPS 套餐](https://my.kuroit.com/store/netherlands-nl-vps-servers?aff=419)
 
 ### 美国阿什本机房 ⭐⭐⭐
 
@@ -192,7 +192,7 @@ Kuroit 是 2019 年在英国正式注册的主机商（公司注册号 12230479�
 
 **适合人群：** 需要美国东海岸 IP 或者做 TikTok 相关业务的用户。
 
-:point_right: [查看阿什本 VPS 套餐](https://my.kuroit.com/store/ashburn-usa-vps-servers?aff=419)
+👉 [查看阿什本 VPS 套餐](https://my.kuroit.com/store/ashburn-usa-vps-servers?aff=419)
 
 ## 机房测速工具（购买前必测）
 
@@ -281,7 +281,7 @@ Kuroit 这次的 26% 永久折扣确实挺给力的，尤其是对那些需要�
 
 最后提醒一句：VPS 这东西，买之前一定要先测速，别光看价格便宜就冲动下单。机房再多，线路不行也白搭。
 
-:point_right: [立即访问 Kuroit 官网领取 26% 优惠](https://my.kuroit.com/aff.php?aff=419)
+👉 [立即访问 Kuroit 官网领取 26% 优惠](https://my.kuroit.com/aff.php?aff=419)
 
 ---
 
